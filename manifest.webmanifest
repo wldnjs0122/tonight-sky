@@ -1,0 +1,17 @@
+{
+  "name": "오늘 밤 하늘",
+  "short_name": "밤하늘",
+  "description": "지금 내 머리 위 하늘의 별·별자리·행성·달, 그리고 그 별빛이 몇 년 전에 출발했는지",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070f",
+  "theme_color": "#05070f",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
